@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "name": "aidlc-expenses-control",
+  "id": "6e606204-8d4c-416c-a65a-c99e8950edb3",
+  "client": "Personal (Gustavo Vazquez)",
+  "sharedConfig": {
+    "home": "branch:app",
+    "branch": "arkitect-config",
+    "write": { "default": "direct" }
+  },
+  "repos": {
+    "app": {
+      "identity": "github.com/gustavovazquezgtz/aidlc-expenses-control",
+      "defaultPath": ".",
+      "delivery": { "platform": "github", "baseBranch": "main", "mode": "pull_request", "githubAccount": "gustavovazquezgtz" }
+    }
+  },
+  "naming": {
+    "branch": "feature/{key}-{slug}",
+    "commit": "{type}({scope}): {summary} [{key}]",
+    "commitBody": true,
+    "prTitle": "{key}: {title}",
+    "prTemplate": null,
+    "commitlint": null
+  },
+  "tickets": { "provider": "linear", "mode": "manage", "scope": { "team": "BUS" } },
+  "design": {
+    "system": null,
+    "references": [],
+    "visualReviewRequired": true,
+    "mockup": { "mode": "html", "devCommand": null, "screenshot": null, "viewports": ["390x844"] }
+  },
+  "review": { "required": true, "post": "ask" },
+  "build": { "subagents": "auto", "maxParallel": 3, "maxAgents": 6 }
+}
