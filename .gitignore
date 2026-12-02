@@ -3,3 +3,10 @@ node_modules/
 .env
 .DS_Store
 aidlc-expenses-control/
+
+# Xcode / iOS
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+.build/
